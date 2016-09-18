@@ -35,6 +35,10 @@ Your requirements were:
 ## Won’t haves:
 - [X] ­The game won’t contain an option to change the controls
 
+
+## Problems
+- You should really make your repo private
+
 *Below here does not count yet:*
 
 # Git
