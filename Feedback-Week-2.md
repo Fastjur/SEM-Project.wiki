@@ -1,5 +1,3 @@
-Group -1 Week 2
-
 # Requirements:
 
 Your requirements were:
