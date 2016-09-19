@@ -23,7 +23,7 @@ Your requirements were:
 - [X] ­single player button
 - [ ] ­multiplayer button
 - [X] ­quit button
-- [ ] ­The game should show controls before the game starts
+- [X] ­The game should show controls before the game starts
 
 ## Could haves:
 - [ ] ­The game could have powerups
