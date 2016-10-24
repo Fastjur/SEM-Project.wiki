@@ -22,6 +22,7 @@ Group -1 - Sprint 4
 **Part 3 (5/5)**
 
 - 
+
 ## Exercise 2
 
 **Part 1 (18/22)**
